@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en-us">
-  <head>
-    <meta charset="utf-8">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Catalina's Liminal Plinko</title>
+    <title>Catalina's Liminal Plinko</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
-  <body>
+  <body style="background-color: black; color: white;">
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
@@ -21,6 +22,9 @@
         <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
         <div id="unity-build-title">Catalina's Liminal Plinko</div>
+        <div style="color: white; margin-top: 24px; font-family: sans-serif; height:100%;">
+            <a href="/about.html" target="_blank" style="color: white;">About this game, Help and FAQ</a> 
+        </div>
       </div>
     </div>
     <script>
@@ -52,12 +56,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/39dbf7fce0d7a0ed8641ff083c948232.loader.js";
+      var loaderUrl = buildUrl + "/6e860781dc1da27a85be8db73c4f68b2.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/27fe3ac3c1f41548d9ad6fc8b149921f.data.unityweb",
+        dataUrl: buildUrl + "/025353ba07436edf611569ca00592a3e.data.unityweb",
         frameworkUrl: buildUrl + "/3ba2c5c337d31ee182b455a92367f199.framework.js.unityweb",
-        codeUrl: buildUrl + "/0815b1c7b2c3c6d2d78ce9c0691ec646.wasm.unityweb",
+        codeUrl: buildUrl + "/453770851263ee3e548ba9342fbb0951.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "VitoBoti @ Vitoware",
         productName: "Catalina's Liminal Plinko",
